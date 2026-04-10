@@ -59,3 +59,6 @@ This project demonstrates:
 - Real-time updates (WebSockets)
 - Analytics dashboard
 - Mobile responsiveness enhancements
+=======
+# CareFlow
+AI-Powered Care Coordination Dashboard
